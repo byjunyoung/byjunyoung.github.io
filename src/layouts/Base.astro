@@ -18,7 +18,15 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    {/* 언어 자동 전환 — 배지로 고른 언어(site-lang, 이력서와 공유)가 있으면 그걸, 없으면 브라우저 언어로 정해 짝 페이지로 보낸다. 그리기 전에 돌아야 해서 헤드 맨 앞 */}
+    {/* 내 방문 제외 — ?ga=off로 한 번 연 브라우저는 GA를 부르지 않는다(localStorage ga-optout, 이력서와 공유). ?ga=on으로 푼다. 언어 이동이 주소를 바꾸기 전에 저장해야 해서 맨 앞 */}
+    <script is:inline>
+      (function () {
+        var m = /[?&]ga=(off|on)(&|$)/.exec(location.search);
+        if (!m) return;
+        try { if (m[1] === 'off') localStorage.setItem('ga-optout', '1'); else localStorage.removeItem('ga-optout'); } catch (e) {}
+      })();
+    </script>
+    {/* 언어 자동 전환 —배지로 고른 언어(site-lang, 이력서와 공유)가 있으면 그걸, 없으면 브라우저 언어로 정해 짝 페이지로 보낸다. 그리기 전에 돌아야 해서 헤드 맨 앞 */}
     <script is:inline define:vars={{ pageLang: lang, altPath: altPath ?? null }}>
       (function () {
         if (!altPath) return; // 영어 짝이 없는 페이지는 그대로
@@ -35,9 +43,11 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         location.replace(want === 'en' ? '/en' + altPath : altPath);
       })();
     </script>
-    {/* GA4 — 페이지별 활성 시간·유입 경로. 언어 자동 이동 중이면 이동 전 페이지를 세지 않는다 */}
+    {/* GA4 — 페이지별 활성 시간·유입 경로. 언어 자동 이동 중이면 이동 전 페이지를 세지 않고, 내 방문 제외 표시가 있으면 아예 부르지 않는다 */}
     <script is:inline>
-      if (!window.__langRedirect) {
+      var gaOff = false;
+      try { gaOff = localStorage.getItem('ga-optout') === '1'; } catch (e) {}
+      if (!window.__langRedirect && !gaOff) {
         window.dataLayer = window.dataLayer || [];
         window.gtag = function () { dataLayer.push(arguments); };
         gtag('js', new Date());
