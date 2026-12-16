@@ -8,7 +8,7 @@ responsibilities: ["Research", "Product Design", "Prototyping", "Project Managem
 with: "김나눔, 윤혜정 (Research Assistants)"
 keywords: ["digital divide", "assistive technology", "inclusive design", "IoT"]
 link: { label: "Master's Thesis", url: "https://drive.google.com/file/d/1Ys_DDoIZfHbj7Bq9uYravbCF2H8DK-5J/view?usp=sharing" }
-tags: ["Research", "Product Design", "Prototyping", "Project Management"]
+tags: ["Research", "Product Design", "Prototyping", "Project Management", "Fusion 360", "3D Printing", "Arduino", "Raspberry Pi"]
 kind: case-study
 cover: ./cover.jpg
 loop: "/media/works/birdy/loop.mp4"

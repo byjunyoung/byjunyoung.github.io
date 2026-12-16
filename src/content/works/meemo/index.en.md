@@ -8,7 +8,7 @@ responsibilities: ["Product Design", "Prototyping"]
 keywords: ["analog memo", "digital memo", "physical computing", "cloud"]
 awards: ["HCI Korea Creative Award, Excellence Award (2021)"]
 link: { label: "HCI Korea 2021 Journal", url: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10530368" }
-tags: ["Product Design", "Prototyping"]
+tags: ["Product Design", "Prototyping", "Fusion 360", "3D Printing", "Arduino", "Raspberry Pi"]
 kind: case-study
 cover: ./cover.jpg
 loop: "/media/works/meemo/loop.mp4"

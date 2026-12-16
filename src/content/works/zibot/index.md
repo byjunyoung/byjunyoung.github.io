@@ -7,7 +7,7 @@ role: "디자인 엔지니어"
 responsibilities: ["Market Research", "Concept Development", "Prototyping"]
 with: "Amy Wang (프로젝트 매니저), Frank (제품 디자이너)"
 keywords: ["stem education", "kids robot", "product design", "silicon valley"]
-tags: ["Market Research", "Concept Development", "Prototyping"]
+tags: ["Market Research", "Concept Development", "Prototyping", "Arduino", "MIT App Inventor", "3D Printing"]
 kind: case-study
 cover: ./cover.png
 loop: "/media/works/zibot/loop.mp4"
