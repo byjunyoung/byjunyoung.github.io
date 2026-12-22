@@ -1,6 +1,6 @@
 ---
 title: "DEUX"
-subtitle: "Face, sound, and voice for a dual-arm humanoid, and its operations console DEUX ON"
+subtitle: "Face, sound, and voice for a semi-humanoid, and its operations console DEUX ON"
 org: "XYZ Inc."
 year: "2026 – Present"
 role: "UX Designer"
@@ -23,7 +23,7 @@ draft: false
 
 ## PROBLEM
 
-DEUX is a dual-arm humanoid that works next to people in stores. It has no human face. The two cameras between its arms are its eyes and its expression display. With only those two eyes, sound, and a voice it has to convey what it is looking at and what it is about to do, so that people give it room and talk to it. At the start, nobody had decided which faces and sounds it needed, or in what units they would be defined and loaded onto the robot.
+DEUX is a semi-humanoid that works next to people in stores. It has no human face. The two cameras between its arms are its eyes and its expression display. With only those two eyes, sound, and a voice it has to convey what it is looking at and what it is about to do, so that people give it room and talk to it. At the start, nobody had decided which faces and sounds it needed, or in what units they would be defined and loaded onto the robot.
 
 There was a problem on the operating side too. The screen that controls the 14 arm joints, the hands, the drive base, and the lift was a developer tool built by engineering, with no document defining it, so the code was the only reference. It had to become a product screen that on-site operators and remote pilots could use as well.
 
