@@ -4,14 +4,14 @@ subtitle: "Unified customer and operator UX for a barista robot system"
 org: "XYZ Inc."
 year: "2025 – Present"
 role: "UX Designer"
-responsibilities: ["System UX", "Voice UX", "UX Design Ops"]
+responsibilities: ["System UX", "Voice UX", "UX Design Ops", "Front-end"]
 keywords: ["barista robot", "kiosk", "voice order", "llm"]
 link: { label: "BarisBrew Website", url: "https://xyzcorp.io/baris" }
 press:
   - { label: "VentureSquare", url: "https://www.venturesquare.net/1102926" }
   - { label: "Money Today", url: "https://www.mt.co.kr/future/2025/11/03/2025110314103736602" }
   - { label: "Robot News", url: "https://www.irobotnews.com/news/articleView.html?idxno=44250" }
-tags: ["System UX", "Voice UX", "UX Design Ops"]
+tags: ["System UX", "Voice UX", "UX Design Ops", "Front-end"]
 kind: case-study
 cover: ./cover.jpg
 loop: "/media/works/barisbrew/loop.mp4"
@@ -81,6 +81,8 @@ The pickup zone shows each order on a display beneath the spot where the cup is 
 
 BarisON is the console from which headquarters runs unmanned stores remotely. We planned power, status, and camera control for stores and robots, one place to manage the headquarters master catalog and each store's products and stock, an alarm system sorted by how urgent each alarm is for operations, and account roles split between headquarters admins and store owners. We also set common policies such as input form validation and button label conventions.
 
+Since the second half of 2026 I have been rebuilding the screens the headquarters operations team works in. I planned and designed the product master, recipes, stock and dispensers, store registration and device setup, coupons, and app push, and I write the screen code myself. It opened to the operations team in November, and the menus of the old console are moving over one by one.
+
 ### Voice ordering, VoiceOrder
 
 <video src="/media/works/barisbrew/voice.mp4" aria-label="A voice ordering demo, from the greeting and a menu question through the order, its confirmation, and pickup" autoplay muted loop playsinline></video>
@@ -89,7 +91,7 @@ With the engineering team, I designed the prompts and conversation flow for LLM-
 
 ## IMPLEMENTATION
 
-PRDs for the kiosk, app, DID, pickup zone, and BarisON link every feature and policy to its Figma screen and keep a change log. Work goes to development in phases.
+PRDs for the kiosk, app, DID, pickup zone, and BarisON link every feature and policy to its Figma screen and keep a change log. Work goes to development in phases. For the headquarters screens I push the screen code myself, and it ships after review by the development team.
 
 We checked the designs with a store pilot checklist, barrier-free kiosk QA, and voice order logs. The logs showed people using voice ordering like a voice assistant, and we looked at that again as a UI problem rather than an AI capability problem.
 

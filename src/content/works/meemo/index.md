@@ -2,7 +2,7 @@
 title: "Meemo"
 subtitle: "손으로 쓴 종이 메모를 클라우드에 자동으로 저장하는 메모 시스템"
 org: "UNIST"
-year: "2020 (6m)"
+year: "2020"
 role: "디자인 엔지니어"
 responsibilities: ["Product Design", "Prototyping"]
 keywords: ["analog memo", "digital memo", "physical computing", "cloud"]

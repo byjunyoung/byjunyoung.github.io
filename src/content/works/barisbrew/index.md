@@ -4,14 +4,14 @@ subtitle: "바리스타 로봇 시스템의 고객과 운영자를 아우르는 
 org: "XYZ Inc."
 year: "2025 – 현재"
 role: "UX 디자이너"
-responsibilities: ["System UX", "Voice UX", "UX Design Ops"]
+responsibilities: ["System UX", "Voice UX", "UX Design Ops", "Front-end"]
 keywords: ["barista robot", "kiosk", "voice order", "llm"]
 link: { label: "BarisBrew 홈페이지", url: "https://xyzcorp.io/baris" }
 press:
   - { label: "벤처스퀘어", url: "https://www.venturesquare.net/1102926" }
   - { label: "머니투데이", url: "https://www.mt.co.kr/future/2025/11/03/2025110314103736602" }
   - { label: "로봇신문", url: "https://www.irobotnews.com/news/articleView.html?idxno=44250" }
-tags: ["System UX", "Voice UX", "UX Design Ops"]
+tags: ["System UX", "Voice UX", "UX Design Ops", "Front-end"]
 kind: case-study
 cover: ./cover.jpg
 loop: "/media/works/barisbrew/loop.mp4"
@@ -81,6 +81,8 @@ draft: false
 
 본사가 무인 매장을 원격으로 운영하는 콘솔입니다. 매장과 로봇의 전원, 상태, 카메라 제어, 본사 마스터와 지점 판매 상품, 재고를 한곳에서 관리하는 구조, 운영에 얼마나 급한지로 나눈 알람 체계, 본사 관리자와 매장 점주로 나뉜 계정 역할을 기획했습니다. 입력 폼 검증과 버튼 라벨 표기 기준 같은 공통 정책도 세웠습니다.
 
+2026년 하반기부터는 본사 운영팀이 쓰는 화면을 새로 짜고 있습니다. 상품 마스터, 레시피, 재고와 디스펜서, 매장 등록과 기기 구성, 쿠폰, 앱 푸시를 기획하고 디자인했고 화면 코드도 직접 구현합니다. 11월에 운영팀에 열었고 기존 콘솔의 메뉴를 차례로 옮기고 있습니다.
+
 ### 음성 주문 VoiceOrder
 
 <video src="/media/works/barisbrew/voice.mp4" aria-label="음성 주문 시연 영상. 인사와 메뉴 질문에서 주문과 확인, 픽업까지 이어진다" autoplay muted loop playsinline></video>
@@ -89,7 +91,7 @@ LLM 기반 음성 주문의 프롬프트와 대화 흐름을 개발팀과 함께
 
 ## IMPLEMENTATION
 
-키오스크, 앱, DID, 픽업존, BarisON마다 PRD를 두고 기능과 정책마다 Figma 화면을 연결해 변경 이력을 남깁니다. 개발에는 단계별로 나눠 넘깁니다.
+키오스크, 앱, DID, 픽업존, BarisON마다 PRD를 두고 기능과 정책마다 Figma 화면을 연결해 변경 이력을 남깁니다. 개발에는 단계별로 나눠 넘깁니다. 본사 운영 화면은 화면 코드를 직접 올리고 개발팀 리뷰를 거쳐 배포합니다.
 
 설계는 매장 시범 운영 체크리스트, 배리어프리 키오스크 QA, 음성 주문 로그로 확인했습니다. 로그를 보니 사람들이 음성 주문을 음성 비서처럼 쓰고 있었고 이걸 AI 성능 문제가 아니라 UI 문제로 다시 봤습니다.
 

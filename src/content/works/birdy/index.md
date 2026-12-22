@@ -2,7 +2,7 @@
 title: "Birdy"
 subtitle: "노년층 가족 소통을 위한 종이 기반 메시징 디바이스"
 org: "UNIST"
-year: "2021 (1y)"
+year: "2021"
 role: "리드 연구원"
 responsibilities: ["Research", "Product Design", "Prototyping", "Project Management"]
 with: "김나눔, 윤혜정 (보조 연구원)"

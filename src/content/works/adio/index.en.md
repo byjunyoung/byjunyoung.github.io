@@ -2,7 +2,7 @@
 title: "ADIO"
 subtitle: "Research on an audiobook experience combined with tactile interaction"
 org: "UNIST"
-year: "2020 (1y)"
+year: "2020"
 role: "Research Assistant"
 responsibilities: ["User Study", "Data Analysis & Visualization", "Prototyping - Book Lever"]
 with: "이경룡 (Lead Researcher), 김범 (Research Assistant)"

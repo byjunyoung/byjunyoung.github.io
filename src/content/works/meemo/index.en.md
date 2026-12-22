@@ -2,7 +2,7 @@
 title: "Meemo"
 subtitle: "A memo system that saves handwritten paper notes to the cloud automatically"
 org: "UNIST"
-year: "2020 (6m)"
+year: "2020"
 role: "Design Engineer"
 responsibilities: ["Product Design", "Prototyping"]
 keywords: ["analog memo", "digital memo", "physical computing", "cloud"]

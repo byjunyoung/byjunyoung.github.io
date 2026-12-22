@@ -2,7 +2,7 @@
 title: "Birdy"
 subtitle: "A paper-based messaging device for family communication with older adults"
 org: "UNIST"
-year: "2021 (1y)"
+year: "2021"
 role: "Lead Researcher"
 responsibilities: ["Research", "Product Design", "Prototyping", "Project Management"]
 with: "김나눔, 윤혜정 (Research Assistants)"

@@ -2,7 +2,7 @@
 title: "ZIBOT KK"
 subtitle: "Developing a kids' educational robot concept for the U.S. market"
 org: "ZIBOT"
-year: "2018 (1y)"
+year: "2018 – 2019"
 role: "Design Engineer"
 responsibilities: ["Market Research", "Concept Development", "Prototyping"]
 with: "Amy Wang (Project Manager), Frank (Product Designer)"

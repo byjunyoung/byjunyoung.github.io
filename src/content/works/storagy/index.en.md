@@ -4,10 +4,10 @@ subtitle: "Nonverbal HRI for an indoor delivery robot"
 org: "XYZ Inc."
 year: "2025 – Present"
 role: "UX Designer"
-responsibilities: ["HRI Design", "LED & Sound Feedback", "Expressive Display"]
+responsibilities: ["HRI Design", "LED & Sound Feedback", "Expressive Display", "Front-end"]
 keywords: ["hri", "delivery robot", "nonverbal interaction"]
 link: { label: "STORAGY Website", url: "https://xyzcorp.io/STORAGY" }
-tags: ["HRI Design", "LED & Sound Feedback", "Expressive Display"]
+tags: ["HRI Design", "LED & Sound Feedback", "Expressive Display", "Front-end"]
 kind: case-study
 cover: ./cover.png
 loop: "/media/works/storagy/loop.mp4"
@@ -46,6 +46,8 @@ The front display carries the face; the LED under the body shows the system stat
 <video src="/media/works/storagy/delivery.mp4" aria-label="STORAGY moving down a corridor, riding the elevator, and delivering to an office" autoplay muted loop playsinline></video>
 
 STORAGY takes the drinks BarisBrew makes, rides the elevator, and delivers them to the desk. I defined the scenarios and states for this multi-floor delivery and planned the features and screens of MobileON, the console that controls the robot remotely. A face was added for each step of the elevator ride, calling, boarding, choosing the floor, and getting off, along with faces for a blocked path and for error and emergency stop.
+
+Since November 2026 I have been building the STORAGY ON operations console with the development team. I planned and designed the screens for robot status and self-diagnosis, runs, maps, destinations, the charging dock, and operation settings, and I write the screen code myself.
 
 ## IMPACT
 

@@ -4,10 +4,10 @@ subtitle: "실내 배송 로봇의 비언어적 HRI"
 org: "XYZ Inc."
 year: "2025 – 현재"
 role: "UX 디자이너"
-responsibilities: ["HRI Design", "LED & Sound Feedback", "Expressive Display"]
+responsibilities: ["HRI Design", "LED & Sound Feedback", "Expressive Display", "Front-end"]
 keywords: ["hri", "delivery robot", "nonverbal interaction"]
 link: { label: "스토리지 홈페이지", url: "https://xyzcorp.io/STORAGY" }
-tags: ["HRI Design", "LED & Sound Feedback", "Expressive Display"]
+tags: ["HRI Design", "LED & Sound Feedback", "Expressive Display", "Front-end"]
 kind: case-study
 cover: ./cover.png
 loop: "/media/works/storagy/loop.mp4"
@@ -46,6 +46,8 @@ draft: false
 <video src="/media/works/storagy/delivery.mp4" aria-label="STORAGY가 복도를 지나 엘리베이터를 타고 사무실까지 배송하는 영상" autoplay muted loop playsinline></video>
 
 BarisBrew가 만든 음료를 STORAGY가 받아 엘리베이터로 층을 옮겨 자리까지 배송합니다. 이 다층 배송의 시나리오와 상태를 정의하고 로봇을 원격으로 제어하는 운영 콘솔 MobileON의 기능과 화면을 기획했습니다. 엘리베이터를 호출하고 타고 목적층을 고르고 내리는 단계마다 표정을 더했고 경로가 막혔을 때, 오류와 비상정지 표정도 추가했습니다.
+
+2026년 11월부터는 운영 콘솔 STORAGY ON을 개발팀과 함께 만들고 있습니다. 로봇 상태와 자가진단, 운행, 지도, 목적지, 충전대, 운영 설정 화면을 기획하고 디자인했고 화면 코드도 직접 구현합니다.
 
 ## IMPACT
 

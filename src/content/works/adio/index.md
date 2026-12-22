@@ -2,7 +2,7 @@
 title: "ADIO"
 subtitle: "촉각 인터랙션을 결합한 오디오북 경험 연구"
 org: "UNIST"
-year: "2020 (1y)"
+year: "2020"
 role: "보조 연구원"
 responsibilities: ["User Study", "Data Analysis & Visualization", "Prototyping - Book Lever"]
 with: "이경룡 (리드 연구원), 김범 (보조 연구원)"
