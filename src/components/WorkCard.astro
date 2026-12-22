@@ -20,7 +20,7 @@ const poster = d.loop ? (await getImage({ src: d.cover, width: 960, format: 'jpg
     <p class="org">{d.org} · {d.year}</p>
     <p class="sub">{d.subtitle}</p>
     <div class="meta">
-      <span class="badge">{d.kind === 'case-study' ? 'Case study' : 'Note'}</span>
+      {d.kind !== 'case-study' && <span class="badge">Note</span>}
       {d.tags.map((t) => <span>{t}</span>)}
     </div>
   </div>
