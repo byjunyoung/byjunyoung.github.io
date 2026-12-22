@@ -41,7 +41,7 @@ The Robot Design team shaped the robot, the Robot Intelligence team put the face
 
 <video src="/media/works/deux/faces.mp4" aria-label="DEUX's eight emotion faces and its blink, playing together in a 3x3 grid" autoplay muted loop playsinline></video>
 
-Every face is made from the position, size, motion, and color of two eyes alone. I defined 20: emotions such as happiness, laughing, heart, sparkle, surprise, fear, sadness, and anger; four gaze directions for following a person; blinking and looking around; and state faces for booting, loading, sleep, charging, and error. Booting was designed as one sequence of eye motion, sound, and movement.
+I first set the authoring rule: every face is made from the position, size, motion, and color of two eyes alone. On that rule I defined emotions such as happiness, laughing, heart, sparkle, surprise, fear, sadness, and anger; four gaze directions for following a person; blinking and looking around; and state faces for booting, loading, sleep, charging, and error. Booting was designed as one sequence of eye motion, sound, and movement.
 
 ### Sound and voice
 
@@ -61,7 +61,7 @@ A few rules were set in moving it from a developer tool to a product screen. Whi
 
 ## IMPLEMENTATION
 
-The 20 faces were produced as GIF and MP4 and handed over together with the vocabulary database; the robot's display plays them as MP4. The Robot Intelligence team wired the face-and-sound mapping and the demo voice lines to controller buttons.
+The faces were produced as GIF and MP4 and handed over together with the vocabulary database; the robot's display plays them as MP4. The Robot Intelligence team wired the face-and-sound mapping and the demo voice lines to controller buttons.
 
 DEUX ON is written in React and TypeScript, and the 3D pose view renders the robot's URDF model with three.js. It deploys to the robot's isolated on-site network without internet, with the backend address set in a single config file. The screen's history lives in the PRD change log, and the repository keeps a record of changes per session.
 
