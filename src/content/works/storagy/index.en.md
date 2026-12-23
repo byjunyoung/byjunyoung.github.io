@@ -47,7 +47,7 @@ The front display carries the face; the LED under the body shows the system stat
 
 STORAGY takes the drinks BarisBrew makes, rides the elevator, and delivers them to the desk. I defined the scenarios and states for this multi-floor delivery and planned the features and screens of MobileON, the console that controls the robot remotely. A face was added for each step of the elevator ride, calling, boarding, choosing the floor, and getting off, along with faces for a blocked path and for error and emergency stop.
 
-Since November 2026 I have been building the STORAGY ON operations console with the development team. I planned and designed the screens for robot status and self-diagnosis, runs, maps, destinations, the charging dock, and operation settings, and I write the screen code myself.
+Since November 2026 I have been building the STORAGY ON operations console with the development team. I planned and designed the screens for robot status and self-diagnosis, runs, maps, destinations, the charging dock, and operation settings, and I write the screen code myself, using AI coding tools.
 
 ## IMPACT
 
