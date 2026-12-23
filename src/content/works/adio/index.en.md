@@ -4,11 +4,11 @@ subtitle: "Research on an audiobook experience combined with tactile interaction
 org: "UNIST"
 year: "2020"
 role: "Research Assistant"
-responsibilities: ["User Study", "Data Analysis & Visualization", "Prototyping - Book Lever"]
+responsibilities: ["User Study", "Data Analysis & Visualization", "Book Lever Prototyping"]
 with: "이경룡 (Lead Researcher), 김범 (Research Assistant)"
 keywords: ["hci", "audiobook", "tangible interaction", "product design"]
 link: { label: "Research Article", url: "https://dl.acm.org/doi/10.1145/3411764.3445440" }
-tags: ["User Study", "Data Analysis & Visualization", "Prototyping - Book Lever"]
+tags: ["User Study", "Data Analysis & Visualization", "Book Lever Prototyping"]
 kind: note
 cover: ./cover.jpg
 loop: "/media/works/adio/loop.mp4"
