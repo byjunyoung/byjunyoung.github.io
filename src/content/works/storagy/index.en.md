@@ -6,7 +6,7 @@ year: "2025 – Present"
 role: "UX Designer"
 responsibilities: ["HRI Design", "LED & Sound Feedback", "Expressive Display", "Front-end"]
 keywords: ["hri", "delivery robot", "nonverbal interaction"]
-link: { label: "STORAGY Website", url: "https://xyzcorp.io/STORAGY" }
+link: { label: "STORAGY Website", url: "https://xyzcorp.ai/STORAGY" }
 tags: ["HRI Design", "LED & Sound Feedback", "Expressive Display", "Front-end"]
 kind: case-study
 cover: ./cover.png
