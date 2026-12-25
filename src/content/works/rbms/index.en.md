@@ -1,6 +1,7 @@
 ---
 title: "RBMS"
 subtitle: "One screen for a building's robots and facilities"
+result: "Robots and facilities of the Seongsu headquarters shown on one screen"
 org: "XYZ Inc."
 year: "2026 – Present"
 role: "UX Designer"

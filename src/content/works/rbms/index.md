@@ -1,6 +1,7 @@
 ---
 title: "RBMS"
 subtitle: "건물의 로봇과 설비를 한 화면에서 보는 관제 시스템"
+result: "성수 사옥의 로봇과 설비를 한 화면에서 관제"
 org: "XYZ Inc."
 year: "2026 – 현재"
 role: "UX 디자이너"

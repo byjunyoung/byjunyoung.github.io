@@ -1,6 +1,7 @@
 ---
 title: "Dot Pad & Dot Canvas"
 subtitle: "UX of a tactile display and its tactile-graphics authoring tool"
+result: "Dot Pad's tactile interface went into the production model; Dot Canvas won a CES 2024 Innovation Award"
 org: "Dot Inc."
 year: "2022 – 2025"
 role: "UX Designer"

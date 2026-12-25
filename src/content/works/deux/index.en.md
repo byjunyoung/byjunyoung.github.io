@@ -1,6 +1,7 @@
 ---
 title: "DEUX"
 subtitle: "Face, sound, and voice for a semi-humanoid, and its operations console DEUX ON"
+result: "Greeted people with these faces, sounds, and voice in the 2026 product film and Robot Building Solution demos"
 org: "XYZ Inc."
 year: "2026 – Present"
 role: "UX Designer"

@@ -1,6 +1,7 @@
 ---
 title: "BarisBrew"
 subtitle: "바리스타 로봇 시스템의 고객과 운영자를 아우르는 UX"
+result: "공공문화공간, 아파트 커뮤니티, 휴양시설 등 여러 유형의 매장에서 운영 중"
 org: "XYZ Inc."
 year: "2025 – 현재"
 role: "UX 디자이너"

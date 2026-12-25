@@ -14,6 +14,7 @@ const works = defineCollection({
     z.object({
       title: z.string().min(1),
       subtitle: z.string().min(1),
+      result: z.string().min(1).optional(),
       org: z.string().min(1),
       year: z.string().min(1),
       role: z.string().min(1),

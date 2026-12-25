@@ -60,7 +60,7 @@
 ### 프로젝트 상세
 1. 히어로: 전폭 미디어 (영상 있으면 영상, 아니면 cover).
 2. 2열: 좌 서술(마크다운 본문), 우 메타 카드 (연한 바탕).
-   - 메타 필드: ORGANIZATION · YEAR · ROLE · RESPONSIBILITIES · WITH · KEYWORDS · LINK. 선택: PRESS · AWARDS.
+   - 메타 필드: RESULT(케이스만, 맨 위. 본문 IMPACT에 있는 성과 한 줄, 2026-12-25) · ORGANIZATION · YEAR · ROLE · RESPONSIBILITIES · WITH · KEYWORDS · LINK. 선택: PRESS · AWARDS.
 3. 본문 안에 전폭 미디어·2-up 미디어·인용 박스가 섞임.
 4. 하단: 다음 프로젝트 링크.
 - 본문 헤딩(PROBLEM / APPROACH / SOLUTION / IMPLEMENTATION / PROTOTYPING / IMPACT / REFLECTION, PROTOTYPING은 하드웨어 제작이 있는 케이스만)은 강제가 아니라 관례. note만 있는 항목은 Note 한 단락.
@@ -94,6 +94,7 @@ works frontmatter:
 |---|---|---|---|
 | title | string | ✓ | |
 | subtitle | string | ✓ | 한 줄 설명 |
+| result | string | | 케이스 첫 화면의 성과 한 줄. IMPACT에 있는 사실만 |
 | org | string | ✓ | |
 | year | string | ✓ | "2021 (1y)" 같은 표기 그대로 |
 | role | string | ✓ | |

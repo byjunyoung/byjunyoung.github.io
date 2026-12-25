@@ -1,6 +1,7 @@
 ---
 title: "Birdy"
 subtitle: "A paper-based messaging device for family communication with older adults"
+result: "Six families exchanged 1,627 messages in three weeks"
 org: "UNIST"
 year: "2021"
 role: "Lead Researcher"

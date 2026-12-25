@@ -1,6 +1,7 @@
 ---
 title: "STORAGY"
 subtitle: "실내 배송 로봇의 비언어적 HRI"
+result: "성수 XYZ 사옥에서 BarisBrew와 연동해 층간 배송 운영 중"
 org: "XYZ Inc."
 year: "2025 – 현재"
 role: "UX 디자이너"

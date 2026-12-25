@@ -1,6 +1,7 @@
 ---
 title: "DEUX"
 subtitle: "세미 휴머노이드 로봇의 표정, 소리, 목소리와 운영 콘솔 DEUX ON"
+result: "2026년 제품 영상과 로봇 빌딩 솔루션 시연에서 이 표정과 소리, 목소리로 사람을 응대"
 org: "XYZ Inc."
 year: "2026 – 현재"
 role: "UX 디자이너"

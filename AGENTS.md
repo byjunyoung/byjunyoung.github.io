@@ -38,6 +38,7 @@ Junyoung Kim 포트폴리오. Astro 정적 사이트, GitHub Pages(main 푸시 �
 - 프레이머 시절 사진은 사용자가 선별한 것이라 빼지 않는다. 많아 보이면 소절로 나눠 배치로 푼다.
 - 미디어는 내용이 맞는 절에 둔다. APPROACH엔 과정 자료(스케치·과정 보드·방향 도식), 완성품 사진·렌더와 시연·컨셉 영상은 SOLUTION에(2026-09-13 지시).
 - 본문 텍스트 블록은 그리드의 절반 폭(`calc(50% - var(--gap)/2)`)이 상한이다. 픽셀 고정 폭으로 바꾸지 않는다.
+- 케이스 프런트매터 `result:`는 정보 표 맨 위 Result 행에 보이는 성과 한 줄이다. 본문 IMPACT에 있는 거시적인 사실만 쓰고, IMPACT를 고치면 같이 고친다(2026-12-25).
 - 프런트매터 `with:`는 이름을 밝힐 수 있는 개인 협업자만 적는다(팀·부서명은 쓰지 않는다). 본인 담당은 `responsibilities:`로 명시하고 메타 카드에 Responsibilities 행으로 보인다(2026-09-07 지시).
 - 본문 이미지 alt는 사진에 실제로 보이는 것만 한 줄로 쓴다 — 지어내지 않는다.
 - 본문 영상: `<video src="/media/works/<slug>/02.mp4" autoplay muted loop playsinline></video>`

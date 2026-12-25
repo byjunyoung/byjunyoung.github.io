@@ -1,6 +1,7 @@
 ---
 title: "ZIBOT KK"
 subtitle: "미국 시장 진출을 위한 키즈 교육 로봇 컨셉 개발"
+result: "최종 목업을 CES 2019 ZIBOT 부스에 전시"
 org: "ZIBOT"
 year: "2018 – 2019"
 role: "디자인 엔지니어"

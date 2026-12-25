@@ -1,6 +1,7 @@
 ---
 title: "Birdy"
 subtitle: "노년층 가족 소통을 위한 종이 기반 메시징 디바이스"
+result: "6가족이 3주 동안 메시지 1,627개를 주고받음"
 org: "UNIST"
 year: "2021"
 role: "리드 연구원"

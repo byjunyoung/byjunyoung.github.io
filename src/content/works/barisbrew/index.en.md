@@ -1,6 +1,7 @@
 ---
 title: "BarisBrew"
 subtitle: "Unified customer and operator UX for a barista robot system"
+result: "Running in many kinds of stores, including public cultural spaces, apartment community centers, and corporate retreats"
 org: "XYZ Inc."
 year: "2025 – Present"
 role: "UX Designer"

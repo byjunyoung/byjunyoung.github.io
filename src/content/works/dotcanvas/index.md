@@ -1,6 +1,7 @@
 ---
 title: "Dot Pad & Dot Canvas"
 subtitle: "촉각 디스플레이와 촉각 그래픽 저작 툴의 UX"
+result: "닷패드 촉각 인터페이스 양산 적용, 닷 캔버스 CES 2024 Innovation Award 수상"
 org: "Dot Inc."
 year: "2022 – 2025"
 role: "UX 디자이너"

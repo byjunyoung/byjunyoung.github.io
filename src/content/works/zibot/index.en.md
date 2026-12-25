@@ -1,6 +1,7 @@
 ---
 title: "ZIBOT KK"
 subtitle: "Developing a kids' educational robot concept for the U.S. market"
+result: "Final mockup shown at ZIBOT's booth at CES 2019"
 org: "ZIBOT"
 year: "2018 – 2019"
 role: "Design Engineer"

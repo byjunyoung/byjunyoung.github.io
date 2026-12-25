@@ -1,6 +1,7 @@
 ---
 title: "STORAGY"
 subtitle: "Nonverbal HRI for an indoor delivery robot"
+result: "Running floor-to-floor delivery with BarisBrew at the XYZ headquarters in Seongsu"
 org: "XYZ Inc."
 year: "2025 – Present"
 role: "UX Designer"

@@ -1,6 +1,7 @@
 ---
 title: "Meemo"
 subtitle: "A memo system that saves handwritten paper notes to the cloud automatically"
+result: "Excellence Award at the HCI Korea Creative Award; paper published at HCI Korea 2021"
 org: "UNIST"
 year: "2020"
 role: "Design Engineer"
