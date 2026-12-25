@@ -92,7 +92,7 @@ With the engineering team, I designed the prompts and conversation flow for LLM-
 
 ## IMPLEMENTATION
 
-PRDs for the kiosk, app, DID, pickup zone, and BarisON link every feature and policy to its Figma screen and keep a change log. Work goes to development in phases. For the headquarters screens I push the screen code myself, and it ships after review by the development team. I use AI coding tools for the implementation, and run specs, screen checks, and handoff through [fig · pm](/en/play/fig-pm), a plugin I built.
+PRDs for the kiosk, app, DID, pickup zone, and BarisON link every feature and policy to its Figma screen and keep a change log. Work goes to development in phases. For the headquarters screens I push the screen code myself, and it ships after review by the development team. I use AI coding tools for the implementation, and run specs and screen checks through [product](/en/play/fig-pm), a plugin I built.
 
 We checked the designs with a store pilot checklist, barrier-free kiosk QA, and voice order logs. The logs showed people using voice ordering like a voice assistant, and we looked at that again as a UI problem rather than an AI capability problem.
 
