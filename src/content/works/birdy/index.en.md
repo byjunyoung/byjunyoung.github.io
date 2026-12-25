@@ -7,7 +7,7 @@ role: "Lead Researcher"
 responsibilities: ["Research", "Product Design", "Prototyping", "Project Management"]
 with: "김나눔, 윤혜정 (Research Assistants)"
 keywords: ["digital divide", "assistive technology", "inclusive design", "IoT"]
-link: { label: "Master's Thesis", url: "https://drive.google.com/file/d/1Ys_DDoIZfHbj7Bq9uYravbCF2H8DK-5J/view?usp=sharing" }
+link: { label: "Master's Thesis", url: "https://scholarworks.unist.ac.kr/handle/201301/73574" }
 tags: ["Research", "Product Design", "Prototyping", "Project Management", "Fusion 360", "3D Printing", "Arduino", "Raspberry Pi"]
 kind: case-study
 cover: ./cover.jpg
@@ -20,6 +20,8 @@ draft: false
 
 Older adults and other users with low digital literacy struggle with messengers because of complex UI layouts, small buttons, and multi-level menus. Contact with family and society thins out, or they miss information they need.
 
+That leaves the phone, and a call needs both people to be free. Parents and grandparents hesitate to call in case they interrupt work or study, and their busy children and grandchildren often can't pick up.
+
 ## APPROACH
 
 ![Diagram of how Birdy links older adults and grandchildren: a handwritten card travels through a messenger to a smartphone](./01.jpg)
@@ -30,8 +32,8 @@ We designed Birdy, a dedicated device used in place of a smartphone. As lead res
 
 1. **User research:** Through a literature review, task analysis, and user interviews, we found where users with low digital literacy get stuck and what they want.
 1. **Product design:** From the research, we shaped a design that mixes analog elements like paper with hands-on controls, and sketched the first concept.
-1. **Prototype build and testing:** We built three working mockups and ran a three-week field test with six family pairs.
-1. **Data analysis:** With the qualitative and quantitative data, we looked at how people used it and how it felt, and weighed what Birdy changed.
+1. **Prototype build and testing:** We built three working mockups and ran a three-week field test with six family pairs, chosen from 15 that applied. Birdy went into the homes or workplaces of parents and grandparents aged 52 to 88, while their children and grandchildren, who lived elsewhere, kept using their own smartphones.
+1. **Data analysis:** We interviewed each participant five times, before, weekly during, and after the test, and analyzed the interviews with the message logs to weigh what Birdy changed.
 
 We started with three forms. The stand type could come close to the mailbox the older generation grew up with, but it was awkward to live with day to day, so we dropped it. The wall-mounted type could use a large display but left nowhere to write, so we dropped that too. The desk type remained. It shares the desk with the paper and the pen, and it is easy to move.
 
@@ -51,11 +53,11 @@ The paper itself took work. A round card is easy to feed into the device but lea
 
 Birdy is a desktop messaging device for older adults. Handwriting on paper with a pen is the input, and that handwriting is what the family receives.
 
-The screen shows one message at a time. Display size and button layout follow how older adults take in information, and a separate message-only display keeps things from piling up. LED light glowing through the translucent acrylic body shows whether a message came in or went out.
+The screen shows one message at a time. Older adults can find it hard to handle several kinds of information at once, so the display carries messages and nothing else. Rather than making it as large as possible, we kept it close to the size of the paper card. LED light glowing through the translucent acrylic body shows whether a message came in or went out.
 
-Birdy converts a message written on a 66mm paper card and sends it. The texture and quirks of the writing still come through. Twenty emoji cards that come with the device add feeling.
+Birdy converts a message written on a 66mm paper card and sends it. The texture and quirks of the writing still come through. Twenty emoji cards that come with the device add feeling. Ten are faces and ten are words, and each card comes back out after sending, so it can be used again and again.
 
-A few buttons are all it takes. Physical buttons for paging and a simple screen cut the steps down, and received messages appear large on the display.
+A few buttons are all it takes. Physical buttons for paging and a simple screen cut the steps down. A new message appears by itself only when everything before it has been read. If unread messages remain, the screen stays as it is and the user pages through with the button, so none gets missed.
 
 ## IMPLEMENTATION
 
@@ -69,7 +71,7 @@ Development ran along three tracks: hardware, software, and product design. The 
 
 For emoji cards, I first tried telling them apart with barcodes, but the wide-angle camera distorted them too much to read reliably. So I trained Google Teachable Machine on the 20 emoji cards and treated a card as an emoji only when it was more than 90% confident, sending it as a Telegram sticker. Handwriting isn’t recognized as text; it goes as a photo, just as written.
 
-State is carried by light. A new message blinks blue, sending breathes blue, and a finished send turns green. Paging past either end of the list briefly shows “This is the first message” or “This is the last message.”
+State is carried by light. A new message blinks blue three times, sending breathes blue, and a finished send turns green. Paging past either end of the list briefly shows “This is the first message” or “This is the last message.”
 
 ## PROTOTYPING
 
@@ -93,16 +95,18 @@ The code started in the Meemo repository. Between February and July 2021, 37 dat
 
 ![When each family member sent handwritten, typed, emoji, and photo messages over the three weeks, with totals by type](./16.jpg)
 
-Over the three-week field test, how much the older participants messaged and what they talked about both changed.
+Over the three-week field test, how much the parents and grandparents messaged and what they talked about both changed.
 
-The older adults in the six family pairs exchanged an average of 21.5 messages a week. That is about three times as many as before Birdy. One grandparent went from one or two phone calls a week to 35 messages.
+The six families exchanged 1,627 messages in three weeks. The parents and grandparents sent an average of 2 to 12 a day. Only two families had been in touch every day before the test, but messages became more frequent in all six. Four families peaked in the first week, so some of this is the novelty of a new device.
 
-Once they could send at any time, from anywhere, the conversations widened too. Talk that had stopped at greetings moved to everyday life, health, and family news. "Have you eaten?" made room for a grandchild's exam results and hobbies.
+Once they could send a message without worrying about interrupting, the conversations widened too. Talk that had stopped at a greeting over the phone took in plans for the day and small family events. One grandson, who had always been the one to ask how his grandmother was, said she now asks first.
 
-70% of participants said handwriting helped them express feeling. Some drew flowers or changed the size of their letters to do it. 83% kept the paper messages they received, and one grandparent kept a grandchild's notes in a drawer.
+Parents and grandparents added drawings and symbols to convey feeling, and most of the children and grandchildren said they felt sincerity in the handwriting squeezed onto a small card. Some participants kept the paper messages to look at again.
 
 ## REFLECTION
 
 ![Presenting the study results](./24.jpg)
 
 With Birdy I went through every stage of getting a hardware product into a user's hands for the first time. I designed it, built prototypes, showed people how to use it, and collected feedback. Through all of it the device had to keep working and stay easy to use. Testing prototypes and fixing firmware over and over taught me that hardware and software have to be designed together. It was also the first project that made me think about designing with technology for a social problem.
+
+Some limits remain. During the field test, errors sometimes kept a message from going out. We fixed them remotely right away, but the sudden errors flustered the parents and grandparents. Birdy supported conversation between two people, not a family group chat, and it could not send photos or voice.
