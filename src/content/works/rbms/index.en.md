@@ -54,7 +54,7 @@ A button at the top of every control web screen opens ROBI, the conversation pan
 
 ## IMPLEMENTATION
 
-I wrote the requirements, the information architecture, and the screen specs, and designed the dashboard and the signage. From September 2026 I also took part in building the screens. The engineering team builds the server; I share the front-end code with a developer and check it against the real robots and facilities. I used AI coding tools for the implementation. Moving every screen onto the company design system was my part.
+I wrote the requirements, the information architecture, and the screen specs, and designed the dashboard and the signage. For the September 2026 redesign I handled planning and design, built the front end myself, and applied the company design system to every screen. I used AI coding tools for the implementation. The engineering team built the server, and we checked the screens against the real robots and facilities.
 
 A simulation mode and a live-data mode share one interface, so the whole flow can be shown where there is no robot and no server to connect to.
 

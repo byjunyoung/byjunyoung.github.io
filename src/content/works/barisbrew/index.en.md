@@ -41,7 +41,7 @@ Next came the order states. I defined them first, from ordering and payment thro
 
 The documents set the rules. Each product got a PRD, and every feature and policy was paired with its Figma screen page. When a screen and a rule disagree, we fix the document first.
 
-Put the order states on one axis and it becomes clear which stretch each of the five touchpoints, the robot, and the operations console covers.
+Put the order states on one axis and it becomes clear which stretch each of the customer touchpoints, the robot, and the operations console covers.
 
 ## SOLUTION
 
