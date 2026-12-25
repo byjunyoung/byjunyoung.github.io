@@ -39,7 +39,11 @@ I made the representative face and animation for six states: booting, idle, movi
 
 <video src="/media/works/storagy/led.mp4" aria-label="Close-up of the eyes on the front display and the LED under the body lit together" autoplay muted loop playsinline></video>
 
-The front display carries the face; the LED under the body shows the system state. The face tells the person in front of the robot what it is doing now, and the LED shows booting, normal, warning, error, and charging through the color and pattern of the light. One mapping table keeps the two channels from saying different things about the same state.
+![Table of six representative states and what the screen, the voice, and the LED each tell people](./03.jpg)
+
+In October 2026, as the states grew to 29, I divided the channels again. The screen says what is happening now, and the voice says what people need to know. For the LED, I set a standard of four colors, white, green, amber, and red, with movement, so that people can tell from a distance whether they can approach and whether help is needed. One mapping table keeps the channels from saying different things about the same state.
+
+The screen and the voice are running on the robot; the LED has gone only as far as the standard. The light in the photos and video above is from before that standard.
 
 ### Multi-floor delivery
 

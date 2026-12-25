@@ -193,3 +193,8 @@ body { counter-reset: sec; }
   .tlx-panel { grid-row: auto; position: static; margin: 16px 0 24px; }
   .hop { height: 26px; }
 }
+
+.motion { position: fixed; right: 16px; bottom: 16px; z-index: 10; padding: 6px 12px; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 2px; font: inherit; font-size: var(--fs-xs); cursor: pointer; }
+.motion[hidden] { display: none; }
+.motion:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+@media (max-width: 1360px) { .footer { padding-bottom: 72px; } }

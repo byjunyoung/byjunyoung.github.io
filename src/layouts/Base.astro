@@ -106,5 +106,30 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         <a href="https://www.instagram.com/byjunyoung/">Instagram</a>
       </div>
     </footer>
+    {/* 자동 재생 영상을 한 번에 멈춘다. 「동작 줄이기」를 켠 방문자는 멈춘 채로 시작하고, 고른 값은 기억한다 */}
+    <button class="motion" type="button" hidden data-pause={lang === 'ko' ? '영상 멈춤' : 'Pause videos'} data-play={lang === 'ko' ? '영상 재생' : 'Play videos'}></button>
+    <script is:inline>
+      (function () {
+        var videos = document.querySelectorAll('video[autoplay]'), btn = document.querySelector('.motion');
+        if (!videos.length) return;
+        var KEY = 'motion-paused', saved = null;
+        try { saved = localStorage.getItem(KEY); } catch (e) {}
+        var paused = saved ? saved === '1' : matchMedia('(prefers-reduced-motion: reduce)').matches;
+        function apply() {
+          videos.forEach(function (v) {
+            v.autoplay = !paused;
+            if (paused) v.pause(); else v.play().catch(function () {});
+          });
+          btn.textContent = paused ? btn.dataset.play : btn.dataset.pause;
+        }
+        btn.addEventListener('click', function () {
+          paused = !paused;
+          try { localStorage.setItem(KEY, paused ? '1' : '0'); } catch (e) {}
+          apply();
+        });
+        btn.hidden = false;
+        apply();
+      })();
+    </script>
   </body>
 </html>
