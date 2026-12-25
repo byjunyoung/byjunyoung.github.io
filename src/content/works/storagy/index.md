@@ -6,7 +6,7 @@ year: "2025 – 현재"
 role: "UX 디자이너"
 responsibilities: ["HRI Design", "LED & Sound Feedback", "Expressive Display", "Front-end"]
 keywords: ["hri", "delivery robot", "nonverbal interaction"]
-link: { label: "스토리지 홈페이지", url: "https://xyzcorp.io/STORAGY" }
+link: { label: "스토리지 홈페이지", url: "https://xyzcorp.ai/STORAGY" }
 tags: ["HRI Design", "LED & Sound Feedback", "Expressive Display", "Front-end"]
 kind: case-study
 cover: ./cover.png

@@ -6,7 +6,7 @@ year: "2025 – 현재"
 role: "UX 디자이너"
 responsibilities: ["System UX", "Voice UX", "UX Design Ops", "Front-end"]
 keywords: ["barista robot", "kiosk", "voice order", "llm"]
-link: { label: "BarisBrew 홈페이지", url: "https://xyzcorp.io/baris" }
+link: { label: "BarisBrew 홈페이지", url: "https://xyzcorp.ai/brew" }
 press:
   - { label: "벤처스퀘어", url: "https://www.venturesquare.net/1102926" }
   - { label: "머니투데이", url: "https://www.mt.co.kr/future/2025/11/03/2025110314103736602" }
