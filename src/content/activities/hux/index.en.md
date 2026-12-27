@@ -2,7 +2,7 @@
 title: "The Architects"
 subtitle: "Hardware UX Community"
 role: "Co-Founder"
-period: "2024 – 2025 (2y)"
+period: "2023 – 2025 (2y)"
 links: [{ label: "Home", url: "https://uxdesigners.notion.site/2962d67da32c4f218fbea5944f612e60" }, { label: "Instagram", url: "https://www.instagram.com/designers.ux/" }, { label: "LinkedIn", url: "https://www.linkedin.com/groups/14382655/" }]
 cover: ./cover.png
 order: 5
