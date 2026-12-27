@@ -31,8 +31,6 @@ I designed a system that leaves the way people write paper notes alone and moves
 
 First I looked, through user interviews and research, at how people use paper and digital notes. Something had to carry notes written on paper into the digital world, and it could not change anyone's note-taking habits.
 
-That something became Meemo, whose main job is turning paper notes into digital ones right away. Writing happens on paper; finding and organizing happen digitally.
-
 ## SOLUTION
 
 ![Meemo on a desk with round notes in several colors](./02.jpg)

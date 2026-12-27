@@ -66,7 +66,7 @@ Dot Pad is a multi-line tactile area for graphics, a single line of braille bene
 
 ![The team setting up a demo with laptops and Dot Pads at a conference](./06.jpeg) ![A classroom where students each work with a Dot Pad at their desk](./07.jpeg) ![A workshop with users abroad, participants using Dot Canvas on laptops](./08.jpeg)
 
-I designed the Dot Canvas Web and App screens in Figma from what the research showed, and made the GUI with the GUI designer. Teachers and visually impaired students use the same screens, so the structure and the placement of functions had to work for both.
+I designed the Dot Canvas Web and App screens in Figma from what the research showed, and made the GUI with the GUI designer.
 
 I wrote the screen specs and functional specifications and tracked issues in JIRA. Technical changes were worked out with the development team as we scheduled improvements and the release.
 

@@ -10,7 +10,7 @@ order: 6
 draft: false
 ---
 
-Clawd, the mascot already inside Claude Code, standing in your status line. Its pose changes with how much context and usage you have left.
+Clawd, the mascot of the AI coding tool Claude Code, standing in the status line at the bottom of your screen. Its pose changes with how much context and usage you have left.
 
 It started with `/buddy`, which has since been removed. `/buddy` never grew and behaved the same however you worked. So Clawd reacts to your actual usage.
 

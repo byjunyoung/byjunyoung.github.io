@@ -27,7 +27,7 @@ What the members leave is collected in the Yundok Session. You can sort it into 
 
 I made the screens look like a book. Titles and quotes are set in a serif face, and lines divide the page instead of boxes. I tried speech bubbles for the members' writing and took them out because they looked too much like AI chat. Now it is the quoted sentence, then a face, a name, and the text. The logo and the member faces are a lasso drawn in one brushstroke with two eyes.
 
-Members reading the same book can ask to read together. Once accepted, each sees the other's underlines and comments in the text and in the session, and here too only up to where they have read. You can upload your own ePub or pick from the library, which holds about 170 public-domain books. English books can be read in translation.
+Members reading the same book can ask to read together. Once accepted, each sees the other's underlines and comments in the text and in the session, and here too only up to where they have read. You can upload your own ePub or pick from the library, which holds about 350 public-domain books. English books can be read in translation.
 
 It is in Early Access for now, with invitations going to people who joined the waitlist. A lot is still rough, and I fix things as feedback comes in.
 
