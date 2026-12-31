@@ -75,7 +75,7 @@ The camera didn’t work the first time either. I started by trying to find the 
 
 ## IMPACT
 
-![The HCI Korea 2021 Creative Award certificate](./14.jpeg) ![Cover of the HCI Korea 2021 conference proceedings](./15.jpg)
+![The HCI Korea 2021 Creative Award Excellence Award certificate](./14.jpeg) ![Cover of the HCI Korea 2021 conference proceedings](./15.jpg)
 
 Meemo received the Excellence Award at the HCI Korea Creative Award.
 

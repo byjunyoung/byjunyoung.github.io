@@ -68,7 +68,7 @@ Customers order before they arrive and see their queue position and expected com
 
 <video src="/media/works/barisbrew/did.mp4" aria-label="The store display updating orders in brewing and orders waiting for pickup" autoplay muted loop playsinline></video>
 
-In a store with no staff, the display does the calling. It splits orders being brewed from orders waiting for pickup, by order number, and announces completion on screen.
+In a store with no staff, the display calls the order numbers. It splits orders being brewed from orders waiting for pickup, by order number, and announces completion on screen.
 
 ### Pickup zone
 
@@ -80,7 +80,7 @@ The pickup zone shows each order on a display beneath the spot where the cup is 
 
 ![The BarisON operations console: the dashboard and the stock management screen](./07.jpg)
 
-BarisON is the console from which headquarters runs unstaffed stores remotely. We planned power, status, and camera control for stores and robots, one place to manage the headquarters master catalog and each store's products and stock, an alarm system sorted by how urgent each alarm is for operations, and account roles split between headquarters admins and store owners. We also set common policies such as input form validation and button label conventions.
+BarisON is the console from which headquarters runs unstaffed stores remotely. We planned power, status, and camera control for stores and robots, one place to manage the headquarters master catalog and each store's products and stock, alerts tiered by urgency, and account roles split between headquarters admins and store owners. We also set common policies such as input form validation and button label conventions.
 
 Since the second half of 2026 I have been rebuilding the screens the headquarters operations team works in. I planned and designed the product master, recipes, stock and dispensers, store registration and device setup, coupons, and app push, and I am building the front end myself. It opened to the operations team in November, and the menus of the old console are moving over one by one.
 
@@ -106,8 +106,8 @@ The system the UX team designed together runs in many kinds of stores, including
 
 ## REFLECTION
 
-BarisBrew runs in real stores, so feedback from the field came straight back into the design. That pushed me to plan for the whole system rather than a single screen, and to ask first how any change would affect operations. Administrators, café operators, and café customers wanted different things. Splitting the work with two designers, one on the app and one on the web, taught me how to lead as one team.
+BarisBrew runs in real stores, so feedback from the field came straight back into the design. That pushed me to plan for the whole system rather than a single screen, and to ask first how any change would affect operations. Administrators, café operators, and café customers wanted different things. Splitting roles with the two designers on the app and the web and working as one team taught me how to lead.
 
-VoiceOrder was one technical issue after another. Store noise, microphone pickup, and wake word recognition only showed their problems once the feature was in operation, and early on we collected logs, monitored, and fixed things often. People also used it for fun, asking it to speak in dialect. If I did it again, I would cut features. I joined after version 1.0 was largely done, and there were too many features; I would keep the core, then put its usability and stability first.
+VoiceOrder was one technical issue after another. Store noise, microphone pickup, and wake word recognition only showed their problems once the feature was in operation, and early on the engineering team and I collected logs, monitored them, and made frequent fixes. People also used it for fun, asking it to speak in dialect. If I did it again, I would cut features. I joined after version 1.0 was largely done, and there were too many features; I would keep the core, then put its usability and stability first.
 
 Robots often stop at development, never reach users, or never make money. This project had a robot café in real operation. That let me design the user experience of a robot service directly and get feedback on it.

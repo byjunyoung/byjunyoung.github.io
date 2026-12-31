@@ -1,6 +1,6 @@
 ---
 title: "DEUX"
-subtitle: "Face, sound, and voice for a semi-humanoid, and its operations console DEUX ON"
+subtitle: "Face, sound, and voice for a semi-humanoid robot, and its operations console DEUX ON"
 result: "Greeted people with these faces, sounds, and voice in the 2026 product film and Robot Building Solution demos"
 org: "XYZ Inc."
 year: "2026 – Present"
@@ -24,13 +24,13 @@ draft: false
 
 ## PROBLEM
 
-DEUX is a semi-humanoid that works next to people in stores. It has no human face. The two cameras between its arms are its eyes and its expression display. With only those two eyes, sound, and a voice it has to convey what it is looking at and what it is about to do, so that people feel comfortable coming up and talking to it. At the start, nobody had decided which faces and sounds it needed, or in what units they would be defined and loaded onto the robot.
+DEUX is a semi-humanoid robot that works next to people in stores. It has no human face. The two cameras between its arms are its eyes and its expression display. With only those two eyes, sound, and a voice it has to convey what it is looking at and what it is about to do, so that people feel comfortable coming up and talking to it. At the start, nobody had decided which faces and sounds it needed, or in what units they would be loaded onto the robot.
 
 There was a problem on the operating side too. The screen that controls the 14 arm joints, the hands, the drive base, and the lift was a developer tool built by engineering, with no document defining it, so the code was the only reference. It had to become a product screen that on-site operators and remote pilots could use as well.
 
 ## APPROACH
 
-I split the channels into face, sound, voice, and gesture, and defined each channel's vocabulary in one database. Each row holds the name engineering calls as a trigger, when it is used, and which file it is. Emotion and intent go through the eyes and the voice, and sound is kept for system and state signals that are awkward to put into words.
+I split the channels into face, sound, voice, and gesture, and defined each channel's vocabulary in one database. Each entry lists the name engineering calls it by, when it is used, and its file. Emotion and intent go through the eyes and the voice, and sound is kept for system and state signals that are awkward to put into words.
 
 For DEUX ON, the operations console, I first wrote the PRD, laid out the screens as an HTML prototype, then built the screens in the app the Robot Automation team had ported to React. The Robot Automation team owns the backend; the UX team manages the front-end repository. I used AI coding tools for the implementation.
 
@@ -58,7 +58,7 @@ The voice was chosen by having candidates read the same lines. I wrote the perso
 
 DEUX ON is the operations console that handles the robot's posture, movement, and expression on one screen. Its users are the engineers bringing the robot up, on-site operators, and remote pilots. Run state, connections, battery, lift height, the system log, and the emergency stop stay visible on the left, and three control modes are chosen at the top: on-screen, VR, and leader arm, where the robot's arms follow an arm the operator moves by hand. The posture tab moves the 14 arm joints and the hands with sliders, holds pose presets and compliance settings, which decide how softly the arms give way to outside force, and shows the robot's pose in 2D and 3D. The drive tab covers the joystick, wheel steering, and lift height; the expression tab covers faces, sounds, and volume.
 
-A few rules were set in moving it from a developer tool to a product screen. While VR or the leader arm has the robot, on-screen control is locked, but stop and mode switching stay open at all times: this screen must never be left without a way to stop the robot. The lock is announced by the robot status badge in the left panel, and the button that clears it sits there too. An in-body notice banner was tried twice and removed twice, because every time a lock engaged it pushed the tabs and the whole screen down. Colors were reset around safety: red is reserved for the emergency stop alone, faults and input errors are orange, normal is green. The developer screen's own color coding was deliberately not followed. Start and stop apply to the whole robot, not to the tab in view.
+A few rules were set in moving it from a developer tool to a product screen. While VR or the leader arm has the robot, on-screen control is locked, but stop and mode switching stay open at all times: this screen must never be left without a way to stop the robot. The lock is announced by the robot status badge in the left panel, and the button that clears it sits there too. An in-body notice banner was tried twice and removed twice, because every time a lock engaged it pushed the tabs and the whole screen down. Colors were reset around safety: red is reserved for the emergency stop alone, faults and input errors are orange, normal is green. The developer screen's color coding was not followed. Start and stop apply to the whole robot, not to the tab in view.
 
 ## IMPLEMENTATION
 

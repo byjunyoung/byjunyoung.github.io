@@ -19,7 +19,7 @@ Between December 2023 and August 2024 the two groups read a book a month.
 
 ![The books the two groups read each month from December 2023 to August 2024](./06.jpg)
 
-What the hardware group read overlaps with what I do now. February 2024 was Robot UX, and this is what I wrote in my log that month.
+What the hardware group read overlaps with what I do now. The book for February 2024 was *Robot UX*, and this is what I wrote in my log that month.
 
 > A product is constantly delivering some message to its user. That message can be a screen, but it can just as easily be a vibration, an LED, or a change of form.
 
@@ -27,6 +27,6 @@ In the final week I left this question.
 
 > I realized I had been defining the word robot far too narrowly. Maybe the socially smart, interactive product I want to make was a robot all along.
 
-Eighteen months later I moved to a robotics company. Now I work on showing a robot's state through its face, light, and sound.
+Eighteen months later I moved to a robotics company. Now I work on showing a robot's state through facial expressions, light, and sound.
 
 ![Cards and notes on the table at a book study](./01.jpeg) ![Copies of the book the group read together](./04.jpeg) ![Members holding their cards at a meetup](./05.jpeg)

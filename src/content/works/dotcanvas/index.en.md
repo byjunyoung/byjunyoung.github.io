@@ -64,7 +64,7 @@ Dot Pad has a multi-line tactile area for graphics, a single braille line beneat
 
 ![Screen printouts pinned to a whiteboard and connected into a flow](./05.jpg)
 
-![The team setting up a demo with laptops and Dot Pads at a conference](./06.jpeg) ![A classroom where students each work with a Dot Pad at their desk](./07.jpeg) ![A workshop with users abroad, participants using Dot Canvas on laptops](./08.jpeg)
+![The team setting up a demo with laptops and Dot Pads in an exhibition hall](./06.jpeg) ![A classroom where students each work with a Dot Pad at their desk](./07.jpeg) ![A workshop with users abroad, participants using Dot Canvas on laptops](./08.jpeg)
 
 I designed the Dot Canvas Web and App screens in Figma from what the research showed, and made the GUI with the GUI designer.
 

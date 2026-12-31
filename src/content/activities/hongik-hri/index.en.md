@@ -11,7 +11,7 @@ draft: false
 
 On June 19, 2026, I went back to Hongik University's Design Engineering program as an industry juror for the final presentations of its HRI (Human-Robot Interaction) class. The same day I joined the program's information session as an alumnus.
 
-This is the program where I first found UX while studying mechanical engineering. I'd wished I could take the HRI class since I heard it was opening. Now I work as a UX designer at a robotics company, and I got to review the students' work in person.
+This is the program where I first found UX while studying mechanical engineering. Ever since I heard an HRI class was being added, I was interested enough to regret having already graduated. Now I work as a UX designer at a robotics company, and I got to review the students' work in person.
 
 Each team saw robots differently, and that view carried through to interaction details such as movement, sound, and light. They didn't stop at showing features; you could see throughout that they had thought about why a robot should respond the way it does. I went there to judge, but I was the one who learned more.
 

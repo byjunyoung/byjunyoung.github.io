@@ -18,4 +18,4 @@ The videos are on the [InternView YouTube channel](https://youtube.com/channel/U
 <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/cbzAvICNlKA?rel=0&modestbranding=1" title="InternView, episode 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 - [EP2 · What a Silicon Valley startup COO and an AI developer want job seekers to know](https://www.youtube.com/watch?v=aZA-at74w2c)
-- [EP3 · Troolr's co-founders on hiring in Korea and the U.S.](https://www.youtube.com/watch?v=2YyVip9VeS4)
+- [EP3 · The co-founders of Silicon Valley startup Troolr on hiring processes in Korea and the U.S.](https://www.youtube.com/watch?v=2YyVip9VeS4)

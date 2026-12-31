@@ -56,9 +56,9 @@ draft: false
 
 <video src="/media/works/zibot/proto.mp4" autoplay muted loop playsinline aria-label="Working prototype demo: the app receives the color the robot read, and after the quiz is solved the robot drives across the color tiles"></video>
 
-![Wiring for the Arduino Nano, color sensor, Bluetooth module, and servos, beside the app screens where a correct quiz answer sets the robot moving](./21.jpg)
+![Wiring diagram for the Arduino Nano, color sensor, Bluetooth module, and servos, beside the app screens where a correct quiz answer sets the robot moving](./21.jpg)
 
-![A paper mockup made to check size](./10.jpg) ![The prototype testing color recognition on a color tile](./11.jpg)
+![An early paper mockup made to check size](./10.jpg) ![The prototype testing color recognition on a color tile](./11.jpg)
 
 ![The working prototype with its wiring exposed](./13.jpg) ![The control board and motor inside the mockup](./12.jpg)
 
@@ -82,4 +82,4 @@ The final ZIBOT KK mockup was shown at ZIBOT's booth at CES 2019. It was the fir
 
 **It was a hard place to be, and I learned a lot because of it.**
 
-The internship in Silicon Valley in 2018 was nothing like what I had expected. It was a small U.S. branch of a Chinese startup, and the team was two people, a CTO and a PM. Putting the team together and settling how it worked had only just begun. I reduced the communication problems with the headquarters in China through drawings and documents, and reworked inefficient processes myself to put the team's workflow in order. The company then started a new project based on this concept, and I took on product planning and design.
+The 2018 internship in Silicon Valley was not what I had expected. It was a small U.S. branch of a Chinese startup, and the team was two people, a CTO and a PM. Putting the team together and settling how it worked had only just begun. I reduced the communication problems with the headquarters in China through drawings and documents, and reworked inefficient processes myself to put the team's workflow in order. The company then started a new project based on this concept, and I took on product planning and design.

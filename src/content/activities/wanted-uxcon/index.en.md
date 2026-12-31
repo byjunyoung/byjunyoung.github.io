@@ -11,7 +11,7 @@ draft: false
 
 On July 9, 2025, I gave a talk at the Wanted Online UX Conference titled *Crafting Your Career at the Ambiguous Edges of UX*.
 
-I talked about a question I'd been carrying since 2017, when I got serious about UX as a mechanical engineering student: what counts as UX design, what doesn't, and what kind of UX designer I want to be. When the invitation came I wasn't sure I was qualified. But that question was exactly why the organizers reached out. They wanted a talk that people asking the same thing could relate to.
+I talked about a question I'd been carrying since 2017, when I got serious about UX as a mechanical engineering student: what counts as UX design, what doesn't, and what kind of UX designer I want to be. When the invitation came I wasn't sure I was qualified. But that question was exactly why the organizer reached out. They wanted a talk that people asking the same thing could relate to.
 
 The talk boiled down to one simple line.
 

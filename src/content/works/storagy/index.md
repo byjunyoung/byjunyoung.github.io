@@ -30,9 +30,9 @@ draft: false
 
 ### 표정
 
-<video src="/media/works/storagy/faces.mp4" aria-label="장애물·부팅·대기·충전·이동·배송 완료 여섯 상태의 표정을 라벨과 함께 보여 주는 영상" autoplay muted loop playsinline></video>
+<video src="/media/works/storagy/faces.mp4" aria-label="장애물, 부팅, 대기, 충전, 이동, 배송 완료 6개 상태의 표정을 라벨과 함께 보여 주는 영상" autoplay muted loop playsinline></video>
 
-부팅, 대기, 이동, 장애물, 충전, 배송 완료 여섯 상태의 대표 표정과 애니메이션을 만들었습니다. 눈 2개의 위치와 크기, 움직임만으로 상태를 구분합니다.
+부팅, 대기, 이동, 장애물, 충전, 배송 완료 6개 상태의 대표 표정과 애니메이션을 만들었습니다. 눈 2개의 위치와 크기, 움직임만으로 상태를 구분합니다.
 
 ### LED와 디스플레이
 
