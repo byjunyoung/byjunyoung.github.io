@@ -34,13 +34,13 @@ On site, coupons were hard to find, and the coupon confirmation covered the pay 
 
 ![System diagram with order states along the horizontal axis, showing which stretch the kiosk, app, store display, pickup zone, barista robot, and operations console each cover](./09.jpg)
 
-I joined in August 2025 to tie the customer channels and the operations console together as one system UX. I worked as one team with two designers, one on the app and one on the web, and as planner and UX lead I kept the flows and policies consistent across the products.
+I joined in August 2025 to tie the customer channels and the operations console together as one system UX. I worked as one team with two designers, one on the app and one on the web, and I led planning and UX, keeping the flows and policies consistent across the products.
 
 We gathered problems in the field. It started with a trade show operations debrief and an interview with the retail operations lead, and in the summer of 2026 we observed stores directly and mapped usage patterns by store.
 
 Next came the order states. I defined them first, from ordering and payment through brewing, pickup, and retrieval, then aligned the kiosk, app, and displays to show the same state in the same words.
 
-The documents set the rules. Each product got a PRD, and every feature and policy was paired with its Figma screen page. When a screen and a rule disagree, we fix the document first.
+I wrote a PRD for each product and linked every feature and policy to its Figma screen. When a screen and a policy disagree, we fix the PRD first.
 
 Put the order states on one axis and it becomes clear which stretch each of the customer touchpoints, the robot, and the operations console covers.
 
@@ -54,7 +54,7 @@ The five products were split across the UX team and built together. What follows
 
 ![The kiosk option screen and the payment screen](./04.jpg)
 
-We organized the flow from the start screen through menu browsing, item detail, order review, and payment. Coupons are applied on the order review screen by scanning a QR code or entering a code, and payment finishes in two screens: choosing a method and following the terminal guidance. To meet the accessibility standard for unattended terminals, the kiosk gained a physical keypad, voice guidance, high contrast, and magnification, and the start screen carries the entry point for voice ordering.
+We organized the flow from the start screen through menu browsing, item detail, order review, and payment. Coupons are applied on the order review screen by scanning a QR code or entering a code, and payment finishes in two screens: choosing a method and following the terminal guidance. To meet the accessibility standard for self-service kiosks, the kiosk gained a physical keypad, voice guidance, high contrast, and magnification, and the start screen carries the entry point for voice ordering.
 
 ### Mobile app
 
@@ -80,21 +80,21 @@ The pickup zone shows each order on a display beneath the spot where the cup is 
 
 ![The BarisON operations console: the dashboard and the stock management screen](./07.jpg)
 
-BarisON is the console from which headquarters runs unmanned stores remotely. We planned power, status, and camera control for stores and robots, one place to manage the headquarters master catalog and each store's products and stock, an alarm system sorted by how urgent each alarm is for operations, and account roles split between headquarters admins and store owners. We also set common policies such as input form validation and button label conventions.
+BarisON is the console from which headquarters runs unstaffed stores remotely. We planned power, status, and camera control for stores and robots, one place to manage the headquarters master catalog and each store's products and stock, an alarm system sorted by how urgent each alarm is for operations, and account roles split between headquarters admins and store owners. We also set common policies such as input form validation and button label conventions.
 
-Since the second half of 2026 I have been rebuilding the screens the headquarters operations team works in. I planned and designed the product master, recipes, stock and dispensers, store registration and device setup, coupons, and app push, and I write the screen code myself. It opened to the operations team in November, and the menus of the old console are moving over one by one.
+Since the second half of 2026 I have been rebuilding the screens the headquarters operations team works in. I planned and designed the product master, recipes, stock and dispensers, store registration and device setup, coupons, and app push, and I am building the front end myself. It opened to the operations team in November, and the menus of the old console are moving over one by one.
 
 ### Voice ordering, VoiceOrder
 
 <video src="/media/works/barisbrew/voice.mp4" aria-label="A voice ordering demo, from the greeting and a menu question through the order, its confirmation, and pickup" autoplay muted loop playsinline></video>
 
-With the engineering team, I designed the prompts and conversation flow for LLM-based voice ordering: a prompt defining personality, environment, tone, goals, guardrails, and tools; the wake word ("Baris"); barge-in; and the session-end rules and completion screen. The conversation was validated against 12 scenarios, from a basic order to multi-item commands, small-talk interruptions, and budget-based recommendations, and the TTS voice was chosen by listening to the candidates side by side. The kiosk carries the entry point and distinguishes the listening, thinking, responding, and error states with an animation along the screen edge.
+With the engineering team, I designed the prompts and conversation flow for LLM-based voice ordering: a prompt defining personality, environment, tone, goals, guardrails, and tools; the wake word ("Baris"); barge-in; and the session-end rules and completion screen. The conversation was validated against 12 scenarios, from a basic order to multiple commands, small-talk interruptions, and budget-based recommendations, and the TTS voice was chosen by listening to the candidates side by side. The kiosk carries the entry point and distinguishes the listening, thinking, responding, and error states with an animation along the screen edge.
 
 VoiceOrder was [first demonstrated](https://www.linkedin.com/posts/xyzcorporation_ai-robotcafe-agenticai-activity-7378711064454205440-h9Wl) at the Seoul AI Robot Show in September 2025, [unveiled at RoboWorld 2025](https://www.mt.co.kr/future/2025/11/03/2025110314103736602) in November, and then went into a store pilot. The clip above, from the Lounge'X 24h store film, runs from the greeting and a menu question through an order, its confirmation, and pickup.
 
 ## IMPLEMENTATION
 
-PRDs for the kiosk, app, DID, pickup zone, and BarisON link every feature and policy to its Figma screen and keep a change log. Work goes to development in phases. For the headquarters screens I push the screen code myself, and it ships after review by the development team. I use AI coding tools for the implementation, and run specs and screen checks through [product](/en/play/fig-pm), a plugin I built.
+PRDs for the kiosk, app, DID, pickup zone, and BarisON link every feature and policy to its Figma screen and keep a change log. Work goes to development in phases. For the headquarters operations screens I push the front-end code myself, and it ships after review by the engineering team. I use AI coding tools for the implementation, and review specs and screens with [product](/en/play/fig-pm), a plugin I built.
 
 We checked the designs with a store pilot checklist, barrier-free kiosk QA, and voice order logs. The logs showed people using voice ordering like a voice assistant, and we looked at that again as a UI problem rather than an AI capability problem.
 
@@ -102,7 +102,7 @@ We checked the designs with a store pilot checklist, barrier-free kiosk QA, and 
 
 <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/tAH6xt0qpqk?rel=0&modestbranding=1" title="Film introducing the stores where BarisBrew runs" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
-These are the team's results. The system runs in stores of many kinds, including public cultural spaces, apartment community centers, corporate retreats, and unmanned laundromats, and voice ordering went into a store pilot three months after its first demo.
+The system the UX team designed together runs in many kinds of stores, including public cultural spaces, apartment community centers, corporate retreats, and unstaffed laundromats, and voice ordering went into a store pilot three months after its first demo.
 
 ## REFLECTION
 

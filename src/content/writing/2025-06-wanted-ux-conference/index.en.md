@@ -1,5 +1,5 @@
 ---
-title: "Speaking at the Wanted Online UX Conference: designing your own career at the blurry edges of UX"
+title: "Speaking at the Wanted Online UX Conference: Crafting Your Career at the Ambiguous Edges of UX"
 date: "2025-06-13"
 source: "LinkedIn"
 url: "https://www.linkedin.com/feed/update/urn:li:activity:7339094879760748544/"

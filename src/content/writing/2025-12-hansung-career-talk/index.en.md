@@ -1,5 +1,5 @@
 ---
-title: "A career talk for 28 students at the Hansung Science High School gifted program"
+title: "A career talk for 28 students at the Hansung Science High School gifted education center"
 date: "2025-12-17"
 source: "LinkedIn"
 url: "https://www.linkedin.com/feed/update/urn:li:activity:7407058311487004672/"

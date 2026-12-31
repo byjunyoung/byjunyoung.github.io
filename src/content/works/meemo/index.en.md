@@ -45,7 +45,7 @@ Put a paper note into the device and Meemo turns it into an image and uploads it
 
 While it scans, the disc on the front turns slowly, and it stops when the scan is done. The turning disc tells you the scan is in progress, and it adds a little fun to taking notes.
 
-When the scan is done, the note comes back out to be used again or filed away, so the paper workflow carries on as before.
+When the scan is done, the note comes back out. You can reuse it or file it away. What you were doing on paper carries on, and only the note moves to digital.
 
 ## IMPLEMENTATION
 
@@ -53,23 +53,23 @@ When the scan is done, the note comes back out to be used again or filed away, s
 
 ![The six steps one note passes through: insertion, IR detection, servo feed, camera capture, cloud upload, and ejection](./18.jpg)
 
-![The raw photo from inside the device, the image cropped to a circle, and the handwritten memo as uploaded to the cloud](./19.jpg)
+![The raw photo from inside the device, the image cropped to a circle, and the handwritten note as uploaded to the cloud](./19.jpg)
 
-The hands-on part runs on Arduino. When you insert paper, an infrared sensor detects it and a servo motor moves it inside. A stepper motor turns the disc to show progress. For the capture, a 12-LED NeoPixel ring around the camera lights up white to brighten the dark interior.
+The physical interaction runs on an Arduino. When you insert paper, an infrared sensor detects it and a servo motor moves it inside. A stepper motor turns the disc to show progress. For the capture, a 12-LED NeoPixel ring around the camera lights up white to brighten the dark interior.
 
-Cloud storage comes from linking a Raspberry Pi to the Arduino. When the Arduino reports a sheet, the Raspberry Pi takes a 1024×768 photo, crops the center to a square, and applies a round mask in the shape of the memo. The file is named with the capture time and uploaded to Dropbox.
+Cloud storage comes from linking a Raspberry Pi to the Arduino. When the Arduino reports a sheet, the Raspberry Pi takes a 1024×768 photo, crops the center to a square, and applies a round mask in the shape of the note. The file is named with the capture time and uploaded to Dropbox.
 
 ## PROTOTYPING
 
-![Meemo's internal structure: gears, Neopixel ring, camera, proximity sensor, step motor, and servo motor](./12.jpg)
+![Drawing of Meemo's internal structure: gears, NeoPixel ring, camera, proximity sensor, stepper motor, and servo motor](./12.jpg)
 
 ![Meemo on a desk beside a monitor](./08.jpg) ![The camera and sensor seated inside the mockup](./09.jpg)
 
 ![The wiring inside, with a blue note fed in](./10.jpg) ![A machined exterior part held in hand](./11.jpg)
 
-I modeled the exterior and the internal structure in Fusion 360. The shell was CNC-machined, and the internal parts that hold the camera, sensor, and gears were 3D-printed. The stepper motor drives the disc through two spur gears.
+I modeled the exterior and the internal structure in Fusion 360. The exterior was CNC-machined, and the internal parts that hold the camera, sensor, and gears were 3D-printed. The stepper motor drives the disc through two spur gears.
 
-Paper took the most time. Paper that was too thin would not feed, and square corners caught inside the device. After trying different thicknesses, materials, and shapes, I settled on the round memo, and recessed the slot so paper slides in easily.
+Paper took the most time. Paper that was too thin would not feed, and square corners caught inside the device. After trying different thicknesses, materials, and shapes, I settled on the round notes it uses now and recessed the slot so paper slides in easily.
 
 The camera didn’t work the first time either. I started by trying to find the four corners of the sheet, the way document-scanning examples do, but the wide-angle lens I needed for the cramped interior distorted the image too much to find them. The repository still has separate test code for the camera, cropping, the Dropbox upload, and serial communication. Along the way I burned a PCB and redid work after design mistakes.
 

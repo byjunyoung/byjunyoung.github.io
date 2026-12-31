@@ -14,4 +14,4 @@ Clawd, the mascot of the AI coding tool Claude Code, standing in the status line
 
 It started with `/buddy`, which has since been removed. `/buddy` never grew and behaved the same however you worked. So Clawd reacts to your actual usage.
 
-It wraps whatever status line you already run instead of replacing it, so your original status line still shows. It uses only Anthropic's four original poses. My own faces looked like a knock-off, and a level card, a wardrobe, and three new creatures were built and dropped too. Each run takes 0.027 s.
+It wraps whatever status line you already run instead of replacing it, so your original status line still shows. It uses only Anthropic's four original poses. The expressions I drew myself looked like a knock-off, so I took them out, and a level card, a wardrobe, and three new characters were built and dropped too. Each run takes 0.027 s.

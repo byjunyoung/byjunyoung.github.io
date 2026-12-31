@@ -1,5 +1,5 @@
 ---
-title: "18 Claude Code skills for designers and planners, not developers"
+title: "Releasing 18 Claude Code skills for people who design and plan"
 date: "2026-08-27"
 source: "LinkedIn"
 url: "https://www.linkedin.com/feed/update/urn:li:activity:7498737995022446593/"

@@ -9,7 +9,7 @@ order: 6
 draft: false
 ---
 
-UXeed is short for 'UX + Seed', a UX study group that students and practitioners started on their own.
+UXeed, short for 'UX + Seed', is a UX study group that students and practitioners started on their own.
 
 For two years I was lead manager. I ran the online book study and now and then held book talks and networking events. Nicknames paired a modifier with a fruit or vegetable, and we drew the avatars ourselves, so members took part half-anonymously. I set up the community on Notion and Discord myself.
 
