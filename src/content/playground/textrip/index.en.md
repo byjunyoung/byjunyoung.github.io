@@ -17,7 +17,7 @@ After weighing 12 form factors, I settled on a slim landscape bar (120 × 70 × 
 
 Pages turn with a 16 mm roller on the side: 20 detents per turn, 2.51 mm apart, the same spacing as a mouse wheel. Roll slowly and it clicks; roll fast and it spins free.
 
-A solderless prototype showed a 0.70 s e-ink refresh and about one second per page turn in real use. Next come soldering and an aluminium prototype.
+A solderless prototype showed a 0.70 s e-ink refresh and about 1 second per page turn in real use. Next come soldering and an aluminum prototype.
 
 ![Prototype parts laid out: roller, e-ink screen, and board](./01.jpg) ![First sketch of the textrip form](./02.jpg)
 

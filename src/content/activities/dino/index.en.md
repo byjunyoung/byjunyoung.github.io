@@ -13,7 +13,7 @@ DINO is a making club in the design department at [UNIST](https://www.unist.ac.k
 
 I joined in 2021 while in graduate school at UNIST and made things with the club for about a year.
 
-![Club members building with Lego bricks](./01.jpg) ![Photographing the finished build](./02.jpeg) ![A campus built from Lego](./03.jpeg)
+![Club members building with Lego bricks](./01.jpg) ![Photographing the finished build](./02.jpeg) ![A campus model built from Lego](./03.jpeg)
 
 ![Club members at work](./04.jpeg) ![The finished campus model with the cards made alongside it](./05.jpg)
 

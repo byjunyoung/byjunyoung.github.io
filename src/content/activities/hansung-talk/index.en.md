@@ -13,7 +13,7 @@ On October 25, 2025, I gave a career talk to 28 middle school students at the Ha
 
 It was my first time telling my story to middle schoolers. After a lot of thought, I decided to say what I would tell my younger self, who only studied hard. The talk had three messages.
 
-1. Exploring a career starts with exploring yourself.
+1. Exploring a career is exploring yourself.
 2. Wandering is not failure; it means the questions have started.
 3. Trying and exploring matter more than certainty.
 
