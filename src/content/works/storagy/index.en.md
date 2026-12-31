@@ -16,7 +16,7 @@ order: 3
 draft: false
 ---
 
-<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/TPq3F_mAeP8?start=28&rel=0&modestbranding=1" title="The Robot Building Solution film, starting at the STORAGY segment" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/TPq3F_mAeP8?start=28&rel=0&modestbranding=1" title="Robot Building Solution introduction video. The STORAGY segment starts at 28 seconds" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## PROBLEM
 
@@ -42,7 +42,7 @@ I made the representative face and animation for six states: booting, idle, movi
 
 ![Table of six representative states and what the screen, the voice, and the LED each tell people](./03.jpg)
 
-In October 2026, as the states grew to 29, I divided the channels again. The screen says what is happening now, and the voice says what people need to know. For the LED, I set a standard of four colors, white, green, amber, and red, with movement, so that people can tell from a distance whether they can approach and whether help is needed. One mapping table keeps the channels from saying different things about the same state.
+In October 2026, as the states grew to 29, I redefined what each channel does. The screen says what is happening now, and the voice says what people need to know. For the LED, I set a standard of four colors, white, green, amber, and red, with movement, so that people can tell from a distance whether they can approach and whether help is needed. One mapping table keeps the channels from saying different things about the same state.
 
 The screen and the voice are implemented on the robot. For the LED, only the standard has been defined so far. The light in the photos and video above predates that standard.
 
@@ -50,7 +50,7 @@ The screen and the voice are implemented on the robot. For the LED, only the sta
 
 <video src="/media/works/storagy/delivery.mp4" aria-label="STORAGY moving down a hallway, riding the elevator, and delivering to an office" autoplay muted loop playsinline></video>
 
-STORAGY takes the drinks BarisBrew makes, rides the elevator, and delivers them to the desk. I defined the scenarios and states for this multi-floor delivery and planned the features and screens of MobileON, the operations console that controls the robot remotely. I added a face for each step of the elevator ride (calling, boarding, choosing the floor, and getting off), along with faces for a blocked path, errors, and emergency stops.
+STORAGY takes the drinks BarisBrew makes, rides the elevator to another floor, and delivers them to people's desks. I defined the scenarios and states for this multi-floor delivery and planned the features and screens of MobileON, the operations console that controls the robot remotely. I added a face for each step of the elevator ride (calling, boarding, choosing the floor, and getting off), along with faces for a blocked path, errors, and emergency stops.
 
 Since November 2026 I have been building the STORAGY ON operations console with the engineering team. I planned and designed the screens for robot status and self-diagnosis, runs, maps, destinations, the charging dock, and operation settings, and I am building the front end myself, using AI coding tools.
 
@@ -64,6 +64,6 @@ It runs floor-to-floor delivery with BarisBrew in the Robot Building Solution at
 
 STORAGY is a robot that runs down hallways. To define feedback for each state, I first had to know in what order the robot moves and where it stops, what it senses and what it cannot know. Half the work was learning how the robot moves. The rest was putting the states and feedback into units and formats the engineering team could build as written. Splitting the channels into face, LED, and sound, and treating the state-by-state mapping table as the source of truth, both came out of that process.
 
-The ideal scenario was the easy part. Waiting, moving, and arriving are covered by six faces. The hard part is everything else: what the robot should show when it meets an obstacle, when nobody picks up what it delivered, when it has to turn back. None of that was defined in one pass, and it is still being filled in on site. This project taught me that a robot's HRI keeps being revised in operation, well after launch. So it is too early to say what I would do differently next time.
+The ideal scenario was the easy part. Waiting, moving, and arriving are covered by six faces. The hard part is everything else: what the robot should show when it meets an obstacle, when nobody picks up what it delivered, when it has to turn back. None of that was defined in one pass, and it is still being filled in on site. This project taught me that a robot's HRI has to keep being revised in operation, even after launch. So it is too early to say what I would do differently next time.
 
 For me, this is the project where I worked with a moving robot rather than a fixed device and covered the whole service scenario of indoor delivery.

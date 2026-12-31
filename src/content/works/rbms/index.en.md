@@ -49,13 +49,13 @@ The same data, rearranged for visitors. Robots are shown floor by floor on a cro
 
 ### AI agent
 
-<video src="/media/works/rbms/console.mp4" aria-label="The lobby conversation view and the building-section dashboard side by side" autoplay muted loop playsinline></video>
+<video src="/media/works/rbms/console.mp4" aria-label="The ROBI chat view and the building cross-section dashboard side by side" autoplay muted loop playsinline></video>
 
 A button at the top of every web console screen opens ROBI, the chat panel. You ask in plain language, for example "Summarize the status of the robots in the building," and the answers and robot event alerts stack up in the same timeline.
 
 ## IMPLEMENTATION
 
-I wrote the requirements, the information architecture, and the screen specs, and designed the dashboard and the signage. For the September 2026 redesign I handled planning and design, built the front end myself, and applied the company design system to every screen. I used AI coding tools for the implementation. The engineering team built the server, and we checked the screens against the real robots and equipment.
+I wrote the requirements, the information architecture, and the screen specs, and designed the dashboard and the signage. For the September 2026 redesign I handled planning, design, and the front end, and applied the company design system to every screen. I used AI coding tools for the implementation. The engineering team built the server, and we checked the screens against the real robots and equipment.
 
 A simulation mode and a live-data mode share one interface, so the whole flow can be shown where there is no robot and no server to connect to.
 

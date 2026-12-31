@@ -19,7 +19,7 @@ draft: false
 
 ## PROBLEM
 
-Older adults and other users with low digital literacy struggle with messengers because of complex UI layouts, small buttons, and multi-level menus. Contact with family and society thins out, or they miss information they need.
+Older adults and other users with low digital literacy struggle with messengers because of complex UI layouts, small buttons, and multi-level menus. As a result, they lose touch with family and society or miss information they need.
 
 That leaves the phone, and a call needs both people to be free. Parents and grandparents hesitate to call in case they interrupt work or study, and their busy children and grandchildren often can't pick up.
 
@@ -56,7 +56,7 @@ Birdy is a tabletop messaging device for older adults. Handwriting on paper with
 
 The screen shows one message at a time. Older adults can find it hard to handle several kinds of information at once, so the display carries messages and nothing else. Rather than making it as large as possible, we kept it close to the size of the paper card. LED light glowing through the translucent acrylic body shows whether a message came in or went out.
 
-Birdy converts a message written on a 66 mm paper card and sends it. The texture and quirks of the writing still come through. Twenty emoji cards that come with the device add feeling. Ten are faces and 10 are pictures such as a heart or clapping hands, and each card comes back out after sending, so it can be used again and again.
+Birdy digitizes a message written on a 66 mm paper card and sends it. The texture and quirks of the writing still come through. Twenty emoji cards that come with the device add feeling. Ten are faces and 10 are pictures such as a heart or clapping hands, and each card comes back out after sending, so it can be used again and again.
 
 A few buttons are all it takes. Physical buttons for paging and a simple screen cut the steps down. A new message appears by itself only when everything before it has been read. If unread messages remain, the screen stays as it is and the user pages through with the buttons, so none gets missed.
 
@@ -84,7 +84,7 @@ The early mockup was foam board. After that I modeled the parts in Fusion 360, 3
 
 The center of the camera's view had to line up exactly with the center of the card, so every part was assembled with bolts and nuts. The cards are thick, weighty paper, and the slot is angled and colored so it is obvious where a card goes. The body is split in half: one side holds the electronics, the other the paper, pen, and emoji book. That ratio was chosen with older users' wariness of new devices in mind.
 
-The code started in the Meemo repository. Between February and July 2021, 37 dated versions were saved.
+The code started in the Meemo repository. Thirty-seven dated versions, saved between February and July 2021, remain.
 
 ## IMPACT
 
