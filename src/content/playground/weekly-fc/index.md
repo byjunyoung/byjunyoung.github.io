@@ -4,7 +4,7 @@ subtitle: "매주 토요일 모이는 풋살 팀의 웹 포털"
 year: "2026"
 stack: "Astro, React, antd, Supabase"
 status: "운영 중"
-links: [{ label: "Site", url: "https://byjunyoung.github.io/weekly-fc/" }, { label: "GitHub", url: "https://github.com/byjunyoung/weekly-fc" }]
+links: [{ label: "Site", url: "https://byjunyoung.github.io/weeklyfc/" }, { label: "GitHub", url: "https://github.com/byjunyoung/weeklyfc" }]
 cover: ./cover.png
 order: 3
 draft: false

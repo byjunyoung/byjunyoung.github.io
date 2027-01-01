@@ -4,7 +4,7 @@ subtitle: "A web portal for my Saturday futsal team"
 year: "2026"
 stack: "Astro, React, antd, Supabase"
 status: "Live"
-links: [{ label: "Site", url: "https://byjunyoung.github.io/weekly-fc/" }, { label: "GitHub", url: "https://github.com/byjunyoung/weekly-fc" }]
+links: [{ label: "Site", url: "https://byjunyoung.github.io/weeklyfc/" }, { label: "GitHub", url: "https://github.com/byjunyoung/weeklyfc" }]
 cover: ./cover.png
 order: 3
 draft: false
